@@ -186,17 +186,16 @@ All process documentation lives in the `docs/` folder of this repository:
 
 ```
 docs/
-├── README.md                                          ← You are here
-├── octoacme-project-management-overview.md            ← High-level overview & principles
-├── octoacme-roles-and-personas.md                     ← Role definitions & responsibilities
-├── octoacme-project-initiation.md                     ← Phase 1: Initiation guide
-├── octoacme-project-planning.md                       ← Phase 2: Planning guide
-├── octoacme-execution-and-tracking.md                 ← Phase 3: Execution & tracking
-├── octoacme-release-and-deployment.md                 ← Phase 4: Release & deployment
-└── octoacme-retrospective-and-continuous-improvement.md  ← Phase 5: Retro & improvement
+├── README.md                                              ← You are here
+├── octoacme-project-management-overview.md               ← High-level overview & principles
+├── octoacme-roles-and-personas.md                        ← Role definitions & responsibilities
+├── octoacme-project-initiation.md                        ← Phase 1: Initiation guide
+├── octoacme-project-planning.md                          ← Phase 2: Planning guide
+├── octoacme-execution-and-tracking.md                    ← Phase 3: Execution & tracking
+├── octoacme-release-and-deployment.md                    ← Phase 4: Release & deployment
+├── octoacme-retrospective-and-continuous-improvement.md  ← Phase 5: Retro & improvement
+└── octoacme-risks-and-communication.md                   ← Cross-phase: Risk & communication
 ```
-
-The `octoacme-risks-and-communication.md` document covers risk management and communication practices that span the entire project lifecycle.
 
 ---
 
